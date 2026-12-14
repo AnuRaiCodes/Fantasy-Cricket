@@ -1,0 +1,6 @@
+pycache_/
+*.pyc
+*.pyo
+venv/
+.env
+fantasy_cricket.db
